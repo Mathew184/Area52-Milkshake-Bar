@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07061a">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Area 52 Milkshake Bar">
+<meta property="og:locale" content="en_ZA">
+<meta property="og:image" content="https://area52milkshakebar.com/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Area 52 Milkshake Bar: a glowing UFO beams up a cow under a starry sky">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..800;1,9..40,400&amp;family=Unbounded:wght@500..900&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+<title>Save Santa · The Area 52 Christmas mission</title>
+<meta name="description" content="The aliens have taken Santa! Every Nice milkshake ordered at Area 52 in Lydenburg brings him one step closer to home. Follow the live rescue and choose your side.">
+<meta property="og:title" content="The aliens have taken Santa! · Area 52 Milkshake Bar">
+<meta property="og:description" content="Every Nice shake brings Santa one step closer to home. Follow the live rescue mission.">
+<meta property="og:url" content="https://area52milkshakebar.com/santa.html">
+</head>
+<body id="top" data-santa-page>
+<!-- ========== SVG library: icons + milkshake illustrations (each symbol is referenced by the use elements below) ========== -->
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <defs>
+    <!-- shared shading for the shake illustrations -->
+    <linearGradient id="g-shade-x" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity=".34"/>
+      <stop offset=".22" stop-color="#fff" stop-opacity=".06"/>
+      <stop offset=".6" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".34"/>
+    </linearGradient>
+    <linearGradient id="g-shade-y" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".2"/>
+      <stop offset=".32" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".32"/>
+    </linearGradient>
+    <linearGradient id="g-glass" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity=".16"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".04"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".12"/>
+    </linearGradient>
+    <radialGradient id="g-floor">
+      <stop offset="0" stop-color="#000" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g-ball" cx=".35" cy=".3" r=".75">
+      <stop offset="0" stop-color="#fff" stop-opacity=".55"/>
+      <stop offset=".35" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".35"/>
+    </radialGradient>
+    <pattern id="p-stripes" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-40)">
+      <rect width="4.5" height="10" fill="#fff"/>
+    </pattern>
+    <pattern id="p-speckle" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.6" fill="#2b1f1c"/><circle cx="11" cy="7" r="1.15" fill="#2b1f1c"/>
+      <circle cx="6" cy="12.5" r="1.35" fill="#2b1f1c"/><circle cx="14" cy="14" r=".95" fill="#2b1f1c"/>
+    </pattern>
+    <!-- whipped cream tiers: no fill, they inherit it from each <use> -->
+    <g id="cream-1"><circle cx="54" cy="118" r="15"/><circle cx="76" cy="114" r="16"/><circle cx="100" cy="112" r="16.5"/><circle cx="124" cy="114" r="16"/><circle cx="146" cy="118" r="15"/><rect x="54" y="110" width="92" height="23" rx="10"/></g>
+    <g id="cream-2"><circle cx="67" cy="96" r="14"/><circle cx="88" cy="90" r="15"/><circle cx="112" cy="90" r="15"/><circle cx="133" cy="96" r="14"/><rect x="67" y="90" width="66" height="19" rx="9"/></g>
+    <g id="cream-3"><circle cx="81" cy="74" r="13"/><circle cx="100" cy="68" r="14"/><circle cx="119" cy="74" r="13"/><rect x="81" y="70" width="38" height="16" rx="8"/></g>
+    <path id="cream-tip" d="M100,33 C107,42 116,49 114.5,58 C113,67 87,67 85.5,58 C84,49 93,42 100,33 Z"/>
+    <!-- Santa's colours -->
+    <radialGradient id="s-suit" cx=".38" cy=".3" r=".85"><stop offset="0" stop-color="#ff5a5f"/><stop offset=".55" stop-color="#e3262e"/><stop offset="1" stop-color="#9e1020"/></radialGradient>
+    <radialGradient id="s-face" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#ffe2c8"/><stop offset="1" stop-color="#f2b48c"/></radialGradient>
+    <linearGradient id="s-fur" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe6f2"/></linearGradient>
+    <!-- a sandwich cookie, reused by several toppings -->
+    <g id="sandwich-cookie">
+      <circle cx="4" cy="0" r="15" fill="#241a18"/>
+      <circle cx="1.6" cy="0" r="15" fill="#f6f0e6"/>
+      <circle cx="-1.6" cy="0" r="15" fill="#2e2320"/>
+      <circle cx="-1.6" cy="0" r="10" fill="none" stroke="#4a3934" stroke-width="2"/>
+      <circle cx="-1.6" cy="0" r="4" fill="none" stroke="#4a3934" stroke-width="1.6"/>
+    </g>
+  </defs>
+
+  <!-- ===== The milkshake. Colour it with CSS custom properties on the <svg>:
+       --shake (drink), --drip (sauce), --straw, --cream, --speckle (0 or 1) ===== -->
+  <symbol id="shake" viewBox="0 0 200 280">
+    <ellipse cx="100" cy="268" rx="62" ry="9" fill="url(#g-floor)"/>
+    <g transform="translate(108 106) rotate(13)">
+      <rect x="-5.5" y="-106" width="11" height="106" rx="2.5" style="fill:var(--straw,#ff3d9a)"/>
+      <rect x="-5.5" y="-106" width="11" height="106" rx="2.5" fill="url(#p-stripes)" opacity=".78"/>
+      <rect x="-5.5" y="-106" width="3.5" height="106" rx="1.75" fill="#fff" opacity=".28"/>
+      <rect x="2.5" y="-106" width="3" height="106" rx="1.5" fill="#000" opacity=".18"/>
+    </g>
+    <path d="M46,124 H154 L137,258 Q136,266 128,266 H72 Q64,266 63,258 Z" fill="url(#g-glass)"/>
+    <path id="shake-liquid" d="M51.8,130 H148.2 L133,250 Q132.2,258 124.5,258 H75.5 Q67.8,258 67,250 Z" style="fill:var(--shake,#ff7ab6)"/>
+    <path d="M51.8,130 H148.2 L133,250 Q132.2,258 124.5,258 H75.5 Q67.8,258 67,250 Z" fill="url(#p-speckle)" style="opacity:var(--speckle,0)"/>
+    <path d="M51.8,130 H148.2 L133,250 Q132.2,258 124.5,258 H75.5 Q67.8,258 67,250 Z" fill="url(#g-shade-x)"/>
+    <path d="M51.8,130 H148.2 L133,250 Q132.2,258 124.5,258 H75.5 Q67.8,258 67,250 Z" fill="url(#g-shade-y)"/>
+    <g style="fill:var(--drip,#4a2418)">
+      <rect x="43" y="117" width="114" height="15" rx="7.5"/>
+      <rect x="51.5" y="124" width="9" height="26" rx="4.5"/>
+      <rect x="66.5" y="124" width="11" height="50" rx="5.5"/>
+      <rect x="85" y="124" width="10" height="31" rx="5"/>
+      <rect x="100" y="124" width="12" height="62" rx="6"/>
+      <rect x="119" y="124" width="10" height="39" rx="5"/>
+      <rect x="135.5" y="124" width="9" height="25" rx="4.5"/>
+    </g>
+    <g fill="#fff" opacity=".3">
+      <rect x="68.6" y="132" width="3" height="36" rx="1.5"/>
+      <rect x="102.4" y="132" width="3.4" height="48" rx="1.7"/>
+      <rect x="121" y="132" width="2.6" height="24" rx="1.3"/>
+    </g>
+    <g transform="translate(100 212)">
+      <circle r="19" fill="#0d0a1a"/>
+      <circle r="19" fill="none" stroke="#b8ff3c" stroke-width="2.2"/>
+      <path d="M0,-11.5 C6.8,-11.5 10.4,-6.9 10.4,-1.7 C10.4,4.2 5.2,9.4 0,11.8 C-5.2,9.4 -10.4,4.2 -10.4,-1.7 C-10.4,-6.9 -6.8,-11.5 0,-11.5 Z" fill="#b8ff3c"/>
+      <ellipse cx="-4.4" cy=".4" rx="3.6" ry="2.2" transform="rotate(28 -4.4 .4)" fill="#0d0a1a"/>
+      <ellipse cx="4.4" cy=".4" rx="3.6" ry="2.2" transform="rotate(-28 4.4 .4)" fill="#0d0a1a"/>
+    </g>
+    <path d="M46,124 H154 L137,258 Q136,266 128,266 H72 Q64,266 63,258 Z" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2"/>
+    <path d="M55.5,140 L61.5,140 L72.5,246 L68,246 Z" fill="#fff" opacity=".4"/>
+    <path d="M140,148 L143,148 L132.4,236 L130.4,236 Z" fill="#fff" opacity=".22"/>
+    <use href="#cream-1" y="4" fill="#4b2453" fill-opacity=".34"/>
+    <use href="#cream-1" style="fill:var(--cream,#fff8f0)"/>
+    <use href="#cream-2" y="4" fill="#4b2453" fill-opacity=".28"/>
+    <use href="#cream-2" style="fill:var(--cream,#fff8f0)"/>
+    <use href="#cream-3" y="4" fill="#4b2453" fill-opacity=".24"/>
+    <use href="#cream-3" style="fill:var(--cream,#fff8f0)"/>
+    <use href="#cream-tip" y="3" fill="#4b2453" fill-opacity=".2"/>
+    <use href="#cream-tip" style="fill:var(--cream,#fff8f0)"/>
+    <path d="M58,118 Q72,106 86,118 T114,116 T144,118" fill="none" style="stroke:var(--drip,#4a2418)" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M72,98 Q86,88 100,98 T128,96" fill="none" style="stroke:var(--drip,#4a2418)" stroke-width="3.6" stroke-linecap="round"/>
+    <g fill="#fff" opacity=".85">
+      <ellipse cx="64" cy="110" rx="6" ry="3" transform="rotate(-18 64 110)"/>
+      <ellipse cx="78" cy="86" rx="5" ry="2.6" transform="rotate(-18 78 86)"/>
+      <ellipse cx="91" cy="64" rx="4.4" ry="2.3" transform="rotate(-20 91 64)"/>
+      <ellipse cx="96" cy="46" rx="2.6" ry="4.6" transform="rotate(28 96 46)"/>
+    </g>
+  </symbol>
+
+  <!-- ===== Toppings (same 200x280 coordinate space as #shake, drawn on top of it) ===== -->
+  <symbol id="top-cherry" viewBox="0 0 200 280">
+    <g transform="translate(70 76) rotate(-26)">
+      <rect x="-6.5" y="-44" width="13" height="50" rx="3" fill="#6a3418"/>
+      <path d="M-6.5,-33 H6.5 M-6.5,-21 H6.5 M-6.5,-9 H6.5" stroke="#4a220f" stroke-width="2"/>
+      <rect x="-6.5" y="-44" width="4.5" height="50" rx="2" fill="#b0703a" opacity=".55"/>
+    </g>
+    <path d="M104,36 C106,25 113,16 123,11" fill="none" stroke="#3d6b12" stroke-width="3.4" stroke-linecap="round"/>
+    <circle cx="101" cy="47" r="13.5" fill="#d8113f"/>
+    <circle cx="101" cy="47" r="13.5" fill="url(#g-ball)"/>
+    <ellipse cx="96" cy="41.5" rx="4.2" ry="3" fill="#fff" opacity=".75" transform="rotate(-25 96 41.5)"/>
+  </symbol>
+
+  <symbol id="top-tropic" viewBox="0 0 200 280">
+    <g transform="translate(150 118) rotate(-8)">
+      <path d="M0,0 L30,-36 A47,47 0 0 1 44,6 Z" fill="#ffd94a"/>
+      <path d="M30,-36 A47,47 0 0 1 44,6" fill="none" stroke="#d9861b" stroke-width="7" stroke-linecap="round"/>
+      <path d="M30,-36 A47,47 0 0 1 44,6" fill="none" stroke="#8a5a12" stroke-width="2" stroke-dasharray="3 6" stroke-linecap="round"/>
+      <path d="M6,-3 L33,-27 M8,1 L39,-6" stroke="#f2b632" stroke-width="2" stroke-linecap="round"/>
+      <path d="M0,0 L30,-36 A47,47 0 0 1 44,6 Z" fill="url(#g-shade-x)" opacity=".5"/>
+    </g>
+    <g transform="translate(99 47) rotate(-14)"><use href="#sandwich-cookie"/></g>
+    <g fill="#2e2320">
+      <circle cx="78" cy="80" r="2.6"/><circle cx="123" cy="78" r="3"/><circle cx="70" cy="104" r="2.4"/>
+      <circle cx="132" cy="104" r="2.2"/><circle cx="96" cy="88" r="2"/><circle cx="111" cy="66" r="2.2"/>
+      <rect x="85" y="112" width="5" height="4" rx="1.4" transform="rotate(20 87 114)"/>
+    </g>
+  </symbol>
+
+  <symbol id="top-gold" viewBox="0 0 200 280">
+    <g transform="translate(66 74) rotate(-22)">
+      <rect x="-12" y="-40" width="24" height="44" rx="3" fill="#5a2c12"/>
+      <path d="M-12,-26 H12 M-12,-12 H12 M0,-40 V4" stroke="#3f1d0a" stroke-width="2"/>
+      <path d="M-13,-6 H13 V10 H-13 Z" fill="#f4c542"/>
+      <path d="M-13,-6 H13 V-1 H-13 Z" fill="#fff3b0" opacity=".7"/>
+      <path d="M-4,-6 L-1,10 M6,-6 L9,10" stroke="#c9962a" stroke-width="1.6"/>
+    </g>
+    <g transform="translate(110 46) rotate(12)"><use href="#sandwich-cookie"/></g>
+    <g fill="#ffe27a">
+      <path d="M140,58 l2.2,6 6,2.2 -6,2.2 -2.2,6 -2.2,-6 -6,-2.2 6,-2.2 Z"/>
+      <path d="M56,46 l1.6,4.4 4.4,1.6 -4.4,1.6 -1.6,4.4 -1.6,-4.4 -4.4,-1.6 4.4,-1.6 Z"/>
+      <path d="M150,96 l1.3,3.6 3.6,1.3 -3.6,1.3 -1.3,3.6 -1.3,-3.6 -3.6,-1.3 3.6,-1.3 Z"/>
+    </g>
+  </symbol>
+
+  <symbol id="top-cookies" viewBox="0 0 200 280">
+    <g transform="translate(82 56) rotate(-18)">
+      <rect x="-16" y="-11" width="32" height="22" rx="6" fill="#d39a55"/>
+      <rect x="-15" y="-13" width="30" height="15" rx="6" fill="#ff8ec4"/>
+      <circle cx="-8" cy="-8" r="1.5" fill="#fff"/><circle cx="-1" cy="-5" r="1.5" fill="#ffd23f"/><circle cx="6" cy="-9" r="1.5" fill="#33c4ff"/><circle cx="10" cy="-4" r="1.5" fill="#b8ff3c"/><circle cx="-11" cy="-3" r="1.4" fill="#7c4dff"/><circle cx="2" cy="-10.5" r="1.3" fill="#fff"/>
+    </g>
+    <g transform="translate(118 52) rotate(16)">
+      <rect x="-15" y="-10" width="30" height="21" rx="6" fill="#c98b48"/>
+      <rect x="-14" y="-12" width="28" height="14" rx="6" fill="#fff4ea"/>
+      <circle cx="-7" cy="-7" r="1.5" fill="#ff5fa8"/><circle cx="0" cy="-4" r="1.5" fill="#33c4ff"/><circle cx="7" cy="-8" r="1.5" fill="#ffd23f"/><circle cx="-10" cy="-3" r="1.4" fill="#b8ff3c"/><circle cx="9" cy="-3" r="1.3" fill="#7c4dff"/>
+    </g>
+    <g fill="#3a2a24">
+      <circle cx="70" cy="100" r="2.6"/><circle cx="132" cy="100" r="2.4"/><circle cx="100" cy="82" r="2.2"/>
+      <circle cx="122" cy="80" r="2"/><circle cx="62" cy="120" r="2.2"/><circle cx="140" cy="122" r="2.4"/><circle cx="86" cy="104" r="1.8"/>
+    </g>
+  </symbol>
+
+  <symbol id="top-mint" viewBox="0 0 200 280">
+    <g transform="translate(80 58) rotate(-15)">
+      <rect x="-17" y="-15" width="34" height="30" rx="4" fill="#4a2614"/>
+      <rect x="-13.5" y="-11.5" width="27" height="23" rx="2.5" fill="#a3f0ad"/>
+      <circle cx="-7" cy="-5" r="3" fill="#6fd17f"/><circle cx="3" cy="-6" r="2.2" fill="#6fd17f"/><circle cx="8" cy="3" r="3.2" fill="#6fd17f"/>
+      <circle cx="-3" cy="5" r="2.4" fill="#6fd17f"/><circle cx="-9" cy="4" r="1.6" fill="#d9ffde"/><circle cx="2" cy="0" r="1.5" fill="#d9ffde"/>
+      <rect x="-17" y="-15" width="34" height="6" rx="3" fill="#6a3a1f"/>
+    </g>
+    <g transform="translate(108 44) rotate(-38)">
+      <path d="M0,0 C8,-11 23,-11 31,0 C23,11 8,11 0,0 Z" fill="#35b24f"/>
+      <path d="M2,0 H27" stroke="#1f8a37" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(110 47) rotate(12)">
+      <path d="M0,0 C7,-9 20,-9 27,0 C20,9 7,9 0,0 Z" fill="#46c75d"/>
+      <path d="M2,0 H23" stroke="#239a3e" stroke-width="1.6" stroke-linecap="round"/>
+    </g>
+    <g fill="#3b1f14">
+      <rect x="122" y="80" width="6" height="4" rx="1.5" transform="rotate(25 125 82)"/>
+      <rect x="66" y="100" width="6" height="4" rx="1.5" transform="rotate(-20 69 102)"/>
+      <rect x="132" y="104" width="5" height="4" rx="1.5" transform="rotate(35 134 106)"/>
+      <rect x="98" y="84" width="5" height="3.5" rx="1.5"/>
+    </g>
+  </symbol>
+
+  <symbol id="top-galaxy" viewBox="0 0 200 280">
+    <g transform="translate(100 44)">
+      <path d="M0,-14 C9,-14 15,-6 13,2 C11,10 5,15 0,16 C-5,15 -11,10 -13,2 C-15,-6 -9,-14 0,-14 Z" fill="#ff3355"/>
+      <path d="M0,-14 C9,-14 15,-6 13,2 C11,10 5,15 0,16 C-5,15 -11,10 -13,2 C-15,-6 -9,-14 0,-14 Z" fill="url(#g-ball)"/>
+      <g fill="#ffe08a"><ellipse cx="-5" cy="-3" rx="1" ry="1.6"/><ellipse cx="4" cy="-5" rx="1" ry="1.6"/><ellipse cx="6" cy="4" rx="1" ry="1.6"/><ellipse cx="-4" cy="6" rx="1" ry="1.6"/><ellipse cx="0" cy="1" rx="1" ry="1.6"/></g>
+      <path d="M0,-12 L-9,-18 L-3,-13 L-6,-22 L0,-15 L6,-22 L3,-13 L9,-18 Z" fill="#35b24f"/>
+    </g>
+    <g transform="translate(132 72) rotate(-22)">
+      <circle r="7.5" fill="#ff5fa8"/><circle r="7.5" fill="url(#g-ball)"/>
+      <ellipse rx="13.5" ry="3.6" fill="none" stroke="#ffd23f" stroke-width="2.4"/>
+      <path d="M-7.4,-1.2 A7.5,7.5 0 0 1 7.4,-1.2" fill="#ff5fa8"/>
+    </g>
+    <g>
+      <circle cx="66" cy="106" r="5.2" fill="#ffcc33"/><circle cx="84" cy="92" r="5" fill="#33c4ff"/><circle cx="120" cy="96" r="5" fill="#b8ff3c"/>
+      <circle cx="142" cy="112" r="5.2" fill="#ff8a3d"/><circle cx="76" cy="70" r="4.6" fill="#8b5cf6"/><circle cx="104" cy="112" r="4.8" fill="#ff5fa8"/>
+      <circle cx="56" cy="124" r="4.4" fill="#33c4ff"/>
+    </g>
+    <g fill="#fff" opacity=".7">
+      <circle cx="64.4" cy="104.4" r="1.6"/><circle cx="82.4" cy="90.4" r="1.5"/><circle cx="118.4" cy="94.4" r="1.5"/>
+      <circle cx="140.4" cy="110.4" r="1.6"/><circle cx="74.6" cy="68.6" r="1.4"/><circle cx="102.4" cy="110.4" r="1.5"/><circle cx="54.6" cy="122.6" r="1.3"/>
+    </g>
+    <g fill="#3b4cc0"><circle cx="130" cy="122" r="5.5"/><circle cx="122" cy="126" r="5"/></g>
+    <g fill="#fff" opacity=".45"><circle cx="128.5" cy="120.2" r="1.5"/><circle cx="120.5" cy="124.4" r="1.4"/></g>
+  </symbol>
+
+  <symbol id="top-nut" viewBox="0 0 200 280">
+    <g transform="translate(100 46) rotate(-8)">
+      <path d="M-17,-5 L17,-5 L12.5,13 L-12.5,13 Z" fill="#5b3016"/>
+      <path d="M-11,-5 L-8.5,13 M-4,-5 L-3,13 M4,-5 L3,13 M11,-5 L8.5,13" stroke="#3f1f0c" stroke-width="1.8"/>
+      <ellipse cx="0" cy="-5" rx="17" ry="5" fill="#7a4420"/>
+      <ellipse cx="-3" cy="-6.4" rx="8" ry="1.8" fill="#a8693a" opacity=".7"/>
+    </g>
+    <g transform="translate(70 98) rotate(32)">
+      <circle cx="-4.5" r="6" fill="#e3b47c"/><circle cx="4.5" r="5.4" fill="#e3b47c"/>
+      <path d="M-8,-2 h3 M-6,2 h3 M2,-2 h3 M4,2 h3" stroke="#b9854c" stroke-width="1.3" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(134 92) rotate(-24)">
+      <circle cx="-4.5" r="6" fill="#e3b47c"/><circle cx="4.5" r="5.4" fill="#e3b47c"/>
+      <path d="M-8,-2 h3 M-6,2 h3 M2,-2 h3 M4,2 h3" stroke="#b9854c" stroke-width="1.3" stroke-linecap="round"/>
+    </g>
+    <g fill="#f2d3a2">
+      <path d="M84,80 l5,-2 2,4 -4,3 Z"/><path d="M116,74 l4,1 -1,4 -4,-1 Z"/><path d="M98,108 l5,0 1,4 -5,1 Z"/>
+      <path d="M58,120 l4,-1 1,4 -4,1 Z"/><path d="M142,118 l4,1 -1,4 -4,-1 Z"/><path d="M120,108 l4,-2 2,3 -4,2 Z"/>
+    </g>
+    <circle cx="80" cy="62" r="5.4" fill="#ff3d9a"/><circle cx="80" cy="62" r="5.4" fill="url(#g-ball)"/>
+    <circle cx="124" cy="60" r="5" fill="#ffcc33"/><circle cx="124" cy="60" r="5" fill="url(#g-ball)"/>
+  </symbol>
+
+  <!-- ===== Christmas toppings ===== -->
+  <symbol id="top-candycane" viewBox="0 0 200 280">
+    <path d="M150,150 L150,84 C150,62 176,58 178,80" fill="none" stroke="#fff8f2" stroke-width="11" stroke-linecap="round"/>
+    <path d="M150,150 L150,84 C150,62 176,58 178,80" fill="none" stroke="#e3193f" stroke-width="11" stroke-linecap="round" stroke-dasharray="7 7"/>
+    <path d="M146,146 L146,86" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".5"/>
+    <g transform="translate(78 62)"><circle r="12" fill="#fff8f2"/><path d="M0,0 L0,-12 A12,12 0 0 1 10.4,-6 Z M0,0 L10.4,6 A12,12 0 0 1 0,12 Z M0,0 L-10.4,6 A12,12 0 0 1 -10.4,-6 Z" fill="#e3193f"/><circle r="12" fill="url(#g-ball)"/></g>
+    <g transform="translate(116 52) scale(.8)"><circle r="12" fill="#fff8f2"/><path d="M0,0 L0,-12 A12,12 0 0 1 10.4,-6 Z M0,0 L10.4,6 A12,12 0 0 1 0,12 Z M0,0 L-10.4,6 A12,12 0 0 1 -10.4,-6 Z" fill="#2fb455"/><circle r="12" fill="url(#g-ball)"/></g>
+    <g fill="#e3193f"><rect x="70" y="96" width="6" height="3" rx="1.5" transform="rotate(30 73 97)"/><rect x="124" y="98" width="6" height="3" rx="1.5" transform="rotate(-25 127 99)"/><rect x="96" y="84" width="6" height="3" rx="1.5"/><rect x="60" y="116" width="6" height="3" rx="1.5" transform="rotate(50 63 117)"/></g>
+  </symbol>
+
+  <symbol id="top-holly" viewBox="0 0 200 280">
+    <path d="M100,46 C88,34 74,36 62,30 C66,40 60,46 66,52 C60,54 58,62 52,64 C66,68 80,62 100,50 Z" fill="#1f8a3f"/>
+    <path d="M100,46 C112,34 126,36 138,30 C134,40 140,46 134,52 C140,54 142,62 148,64 C134,68 120,62 100,50 Z" fill="#27a34b"/>
+    <path d="M100,48 C86,42 74,44 62,32 M100,48 C114,42 126,44 138,32" fill="none" stroke="#14632b" stroke-width="1.6"/>
+    <circle cx="94" cy="44" r="7.5" fill="#d8113f"/><circle cx="106" cy="44" r="7.5" fill="#e3193f"/><circle cx="100" cy="35" r="7.5" fill="#c80f38"/>
+    <g fill="#fff" opacity=".7"><circle cx="91.5" cy="41.5" r="2"/><circle cx="103.5" cy="41.5" r="2"/><circle cx="97.5" cy="32.5" r="2"/></g>
+  </symbol>
+
+  <symbol id="top-snow" viewBox="0 0 200 280">
+    <g fill="#fff" stroke="#cfe6ff" stroke-width="1"><rect x="84" y="40" width="14" height="12" rx="4" transform="rotate(-12 91 46)"/><rect x="104" y="44" width="14" height="12" rx="4" transform="rotate(14 111 50)"/><rect x="94" y="30" width="13" height="11" rx="4"/></g>
+    <g stroke="#7fcfff" stroke-width="2.4" stroke-linecap="round">
+      <g transform="translate(70 90)"><path d="M0,-7 V7 M-6,-3.5 L6,3.5 M-6,3.5 L6,-3.5"/></g>
+      <g transform="translate(130 96)"><path d="M0,-7 V7 M-6,-3.5 L6,3.5 M-6,3.5 L6,-3.5"/></g>
+      <g transform="translate(100 112) scale(.8)"><path d="M0,-7 V7 M-6,-3.5 L6,3.5 M-6,3.5 L6,-3.5"/></g>
+      <g transform="translate(58 116) scale(.7)"><path d="M0,-7 V7 M-6,-3.5 L6,3.5 M-6,3.5 L6,-3.5"/></g>
+      <g transform="translate(142 120) scale(.7)"><path d="M0,-7 V7 M-6,-3.5 L6,3.5 M-6,3.5 L6,-3.5"/></g>
+    </g>
+    <g fill="#e8eef7"><circle cx="82" cy="72" r="3.2"/><circle cx="120" cy="74" r="3.2"/><circle cx="110" cy="94" r="2.6"/><circle cx="88" cy="100" r="2.6"/></g>
+    <g fill="#fff"><circle cx="81" cy="71" r="1.1"/><circle cx="119" cy="73" r="1.1"/></g>
+  </symbol>
+
+  <symbol id="top-coal" viewBox="0 0 200 280">
+    <path d="M86,50 L94,34 L110,30 L120,42 L116,58 L98,62 Z" fill="#1d1820"/>
+    <path d="M94,34 L110,30 L106,44 Z" fill="#3d3540"/><path d="M110,30 L120,42 L106,44 Z" fill="#2c2630"/>
+    <path d="M60,108 L66,98 L78,98 L80,110 L70,116 Z" fill="#231d26"/><path d="M66,98 L78,98 L72,104 Z" fill="#40384a"/>
+    <path d="M124,100 L132,90 L144,94 L142,106 L130,108 Z" fill="#1d1820"/><path d="M132,90 L144,94 L136,98 Z" fill="#3d3540"/>
+    <path d="M100,96 L106,88 L114,92 L112,100 L104,102 Z" fill="#231d26"/>
+    <g fill="#ff8a3d" opacity=".85"><circle cx="112" cy="40" r="1.6"/><circle cx="74" cy="102" r="1.2"/><circle cx="138" cy="96" r="1.2"/></g>
+  </symbol>
+
+  <symbol id="top-gingerbread" viewBox="0 0 200 280">
+    <g transform="translate(60 78) rotate(-28)"><rect x="-4" y="-46" width="8" height="52" rx="3" fill="#8a4a22"/><path d="M-4,-36 H4 M-4,-24 H4 M-4,-12 H4" stroke="#5e2f13" stroke-width="1.6"/></g>
+    <g transform="translate(108 48) rotate(14)">
+      <circle cy="-19" r="11" fill="#b8692d"/>
+      <path d="M-10,-6 C-20,-8 -24,-2 -18,2 L-9,4 L-8,14 C-12,22 -6,26 -2,20 L0,14 L2,20 C6,26 12,22 8,14 L9,4 L18,2 C24,-2 20,-8 10,-6 Z" fill="#b8692d"/>
+      <circle cx="-4" cy="-21" r="1.8" fill="#2a1408"/><circle cx="4" cy="-21" r="1.8" fill="#2a1408"/>
+      <path d="M-4,-15 Q0,-12 4,-15" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M-18,-3 h4 M14,-3 h4 M-8,17 h4 M4,17 h4" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cy="-1" r="1.8" fill="#e3193f"/><circle cy="6" r="1.8" fill="#2fb455"/>
+    </g>
+  </symbol>
+
+  <symbol id="top-santahat" viewBox="0 0 200 280">
+    <path d="M72,56 C70,30 92,14 116,18 C132,20 142,30 146,42 C150,52 142,58 136,52 C130,42 124,40 118,44 C126,48 130,52 128,56 Z" fill="#e3263b"/>
+    <path d="M78,34 C88,22 104,18 118,22" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".25"/>
+    <rect x="66" y="50" width="68" height="15" rx="7.5" fill="#fff8f2"/>
+    <rect x="66" y="58" width="68" height="7" rx="3.5" fill="#4b2453" opacity=".12"/>
+    <circle cx="142" cy="54" r="9" fill="#fff8f2"/><circle cx="139" cy="51" r="3" fill="#fff"/>
+  </symbol>
+
+  <symbol id="top-star" viewBox="0 0 200 280">
+    <path d="M100,16 L107,31 L123,33 L111,44 L114,60 L100,52 L86,60 L89,44 L77,33 L93,31 Z" fill="#ffd23f" stroke="#e59b0c" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M100,22 L104,32 L100,46 Z" fill="#fff6c2" opacity=".8"/>
+    <g fill="#ffd23f"><circle cx="70" cy="96" r="2.4"/><circle cx="132" cy="100" r="2.4"/><circle cx="88" cy="82" r="2"/><circle cx="116" cy="84" r="2"/><circle cx="60" cy="118" r="2"/><circle cx="142" cy="120" r="2"/></g>
+    <g fill="#fff" opacity=".9"><path d="M140,70 l1.4,3.6 3.6,1.4 -3.6,1.4 -1.4,3.6 -1.4,-3.6 -3.6,-1.4 3.6,-1.4 Z"/><path d="M62,62 l1,2.6 2.6,1 -2.6,1 -1,2.6 -1,-2.6 -2.6,-1 2.6,-1 Z"/></g>
+  </symbol>
+
+  <!-- ===== Santa (floating in the tractor beam) ===== -->
+  <symbol id="santa" viewBox="0 0 200 250">
+    <!-- arms raised (being lifted) -->
+    <path d="M64,136 C50,124 40,108 34,90" fill="none" stroke="#c81e2a" stroke-width="20" stroke-linecap="round"/>
+    <path d="M136,136 C150,124 160,108 166,90" fill="none" stroke="#c81e2a" stroke-width="20" stroke-linecap="round"/>
+    <ellipse cx="33" cy="86" rx="13" ry="8" transform="rotate(-62 33 86)" fill="url(#s-fur)"/>
+    <ellipse cx="167" cy="86" rx="13" ry="8" transform="rotate(62 167 86)" fill="url(#s-fur)"/>
+    <circle cx="28" cy="72" r="11" fill="#1d1a22"/><circle cx="172" cy="72" r="11" fill="#1d1a22"/>
+    <circle cx="25" cy="69" r="3.5" fill="#fff" opacity=".25"/><circle cx="169" cy="69" r="3.5" fill="#fff" opacity=".25"/>
+    <!-- legs + boots -->
+    <rect x="72" y="186" width="20" height="34" rx="9" fill="#b71b27"/>
+    <rect x="108" y="186" width="20" height="34" rx="9" fill="#b71b27"/>
+    <ellipse cx="80" cy="226" rx="17" ry="11" fill="#1d1a22"/><ellipse cx="122" cy="226" rx="17" ry="11" fill="#1d1a22"/>
+    <ellipse cx="76" cy="222" rx="6" ry="3" fill="#fff" opacity=".2"/><ellipse cx="118" cy="222" rx="6" ry="3" fill="#fff" opacity=".2"/>
+    <!-- body -->
+    <ellipse cx="100" cy="158" rx="50" ry="44" fill="url(#s-suit)"/>
+    <rect x="93" y="118" width="14" height="80" fill="url(#s-fur)"/>
+    <path d="M52,180 C70,206 130,206 148,180 C150,190 146,200 140,203 C120,214 80,214 60,203 C54,200 50,190 52,180 Z" fill="url(#s-fur)"/>
+    <rect x="50" y="158" width="100" height="15" fill="#1d1a22"/>
+    <rect x="88" y="154" width="24" height="23" rx="4" fill="none" stroke="#ffd23f" stroke-width="4.5"/>
+    <!-- head -->
+    <circle cx="100" cy="86" r="32" fill="url(#s-face)"/>
+    <ellipse cx="80" cy="96" rx="8" ry="5.5" fill="#ff8f8f" opacity=".55"/><ellipse cx="120" cy="96" rx="8" ry="5.5" fill="#ff8f8f" opacity=".55"/>
+    <!-- beard -->
+    <g fill="url(#s-fur)">
+      <circle cx="72" cy="104" r="15"/><circle cx="82" cy="122" r="17"/><circle cx="100" cy="130" r="19"/><circle cx="118" cy="122" r="17"/><circle cx="128" cy="104" r="15"/>
+      <ellipse cx="100" cy="114" rx="30" ry="20"/>
+    </g>
+    <ellipse cx="100" cy="115" rx="6" ry="7" fill="#7a1621"/><ellipse cx="100" cy="117" rx="3.4" ry="3" fill="#ff7a7a"/>
+    <!-- moustache + nose -->
+    <path d="M100,104 C92,98 80,98 74,106 C82,110 92,110 100,106 C108,110 118,110 126,106 C120,98 108,98 100,104 Z" fill="#fff"/>
+    <circle cx="100" cy="98" r="7" fill="#ff9e8a"/><circle cx="98" cy="96" r="2.2" fill="#fff" opacity=".6"/>
+    <!-- eyes + brows (surprised) -->
+    <ellipse cx="89" cy="83" rx="4.2" ry="5.4" fill="#1d1a22"/><ellipse cx="111" cy="83" rx="4.2" ry="5.4" fill="#1d1a22"/>
+    <circle cx="90.4" cy="81" r="1.6" fill="#fff"/><circle cx="112.4" cy="81" r="1.6" fill="#fff"/>
+    <path d="M80,72 C84,66 92,66 96,70" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+    <path d="M104,70 C108,66 116,66 120,72" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+    <!-- hat -->
+    <path d="M66,66 C64,34 88,16 114,20 C134,22 150,34 156,50 C160,60 150,66 144,58 C138,46 130,42 122,44 C132,50 136,58 134,64 Z" fill="url(#s-suit)"/>
+    <rect x="62" y="58" width="76" height="17" rx="8.5" fill="url(#s-fur)"/>
+    <circle cx="152" cy="62" r="10" fill="url(#s-fur)"/>
+  </symbol>
+
+  <!-- ===== Gift box (colour with --gift and --ribbon) ===== -->
+  <symbol id="gift" viewBox="0 0 60 60">
+    <rect x="8" y="24" width="44" height="32" rx="4" style="fill:var(--gift,#8b5cf6)"/>
+    <rect x="4" y="16" width="52" height="12" rx="3" style="fill:var(--gift,#8b5cf6)"/>
+    <rect x="4" y="16" width="52" height="12" rx="3" fill="#fff" opacity=".15"/>
+    <rect x="26" y="16" width="8" height="40" style="fill:var(--ribbon,#ffd23f)"/>
+    <path d="M30,16 C22,4 10,8 16,14 C18,16 24,16 30,16 C36,16 42,16 44,14 C50,8 38,4 30,16 Z" style="fill:var(--ribbon,#ffd23f)"/>
+    <rect x="8" y="28" width="44" height="28" rx="4" fill="#000" opacity=".12"/>
+  </symbol>
+
+  <!-- ===== Icons (24x24, stroked with currentColor) ===== -->
+  <symbol id="i-santa-hat" viewBox="0 0 24 24"><path d="M4.5 17.5C4 10 8.5 5 14 5.5c3 .3 5 2.2 5.7 4.6.4 1.4-1 2-1.8.9-.7-1-1.6-1.4-2.4-1.1 1.4 1.4 2 3.6 1.8 7.6Z"/><rect x="3" y="16.5" width="15" height="4.5" rx="2.25"/><circle cx="20" cy="12.5" r="2.2"/></symbol>
+  <symbol id="i-snowflake" viewBox="0 0 24 24"><path d="M12 2v20M4.2 6.5l15.6 11M4.2 17.5l15.6-11M9 3.5 12 6l3-2.5M9 20.5l3-2.5 3 2.5M3.3 10.3l3.9.9-1.2 3.7M20.7 13.7l-3.9-.9 1.2-3.7M3.3 13.7l3.9-.9-1.2-3.7M20.7 10.3l-3.9.9 1.2 3.7"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></symbol>
+  <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="17" rx="2.5"/><path d="M8 2.5v4M16 2.5v4M3 10h18"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+  <symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+  <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5.5-8 12-8 12s-8-6.5-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 7 8 5.6a1.8 1.8 0 0 0 2 0L21 7"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v5l3.5 2"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2.5h-3a5 5 0 0 0-5 5v3H7v4h3v7h4v-7h3l1-4h-4v-3a1 1 0 0 1 1-1h3Z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-directions" viewBox="0 0 24 24"><path d="M3 11 21 3l-8 18-2-8Z"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 2.5c.6 4.6 2.6 7.3 7.5 9.5-4.9 2.2-6.9 4.9-7.5 9.5-.6-4.6-2.6-7.3-7.5-9.5 4.9-2.2 6.9-4.9 7.5-9.5Z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 24 24"><path d="M5 8h14l-1.6 12.2a2 2 0 0 1-2 1.8H8.6a2 2 0 0 1-2-1.8Z"/><path d="M4 8h16M12 8l3-6"/><path d="M8 8a4 4 0 0 1 8 0"/></symbol>
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 4 14h8l-1 8 9-12h-8Z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9Z"/></symbol>
+  <symbol id="i-gamepad" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="4"/><path d="M6 12h4M8 10v4M15 11h.01M18 13h.01"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5Z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0Z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 16v-4M12 8h.01"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3Z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+  <symbol id="i-alien" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.5c5 0 8.5 3.4 8.5 7.8 0 4.6-4.6 8.9-8.5 11.2-3.9-2.3-8.5-6.6-8.5-11.2 0-4.4 3.5-7.8 8.5-7.8ZM7.2 10.6c.4 1.8 1.8 2.6 3.6 2.4-.4-1.7-1.8-2.6-3.6-2.4ZM16.8 10.6c-1.8-.2-3.2.7-3.6 2.4 1.8.2 3.2-.6 3.6-2.4Z"/></symbol>
+</svg>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="announce" role="region" aria-label="Announcement">
+  <div class="container announce__inner">
+    <p><a class="announce__santa" href="santa.html"><svg class="icon icon--fill" aria-hidden="true"><use href="#i-santa-hat"/></svg>The aliens have taken Santa!<span class="announce__more">&nbsp;Help bring him home</span></a></p>
+    <div class="announce__links">
+      <a href="tel:+27740995437"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>074 099 5437</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Shop+9+River+Crossing+Lydenburg+South+Africa" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Shop 9, River Crossing</a>
+    </div>
+  </div>
+</div>
+
+<header class="site-header" data-header>
+  <div class="container site-header__inner">
+    <a class="brand" href="index.html">
+      <img class="brand__logo" src="assets/logo.jpg" width="48" height="48" alt="">
+      <span class="brand__text"><span class="brand__name">Area <b>52</b></span> <span class="brand__tag">Milkshake Bar</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <ul role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="contact.html">Visit Us</a></li>
+        <li><a href="santa.html" aria-current="page" class="nav-santa"><svg class="icon icon--fill" aria-hidden="true"><use href="#i-santa-hat"/></svg>Save Santa</a></li>
+      </ul>
+    </nav>
+    <div class="site-header__actions">
+      <a class="btn btn--primary btn--sm" href="https://www.google.com/maps/search/?api=1&amp;query=Shop+9+River+Crossing+Lydenburg+South+Africa" target="_blank" rel="noopener">Get directions<svg class="icon" data-diag aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu" data-nav-toggle><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobile-nav" data-mobile-nav inert>
+  <nav aria-label="Mobile">
+    <ol>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="about.html">Our Story</a></li>
+      <li><a href="contact.html">Visit Us</a></li>
+      <li><a href="santa.html" aria-current="page" class="nav-santa">Save Santa<svg class="icon icon--fill" aria-hidden="true"><use href="#i-santa-hat"/></svg></a></li>
+    </ol>
+    <div class="mobile-nav__foot">
+      <p>Shop 9, River Crossing, Lydenburg<br>Call the crew on <a href="tel:+27740995437">074 099 5437</a></p>
+      <a class="btn btn--primary btn--lg" href="https://www.google.com/maps/search/?api=1&amp;query=Shop+9+River+Crossing+Lydenburg+South+Africa" target="_blank" rel="noopener">Get directions<svg class="icon" data-diag aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+    </div>
+  </nav>
+</div>
+
+<main id="main">
+
+  <section class="page-hero page-hero--xmas" aria-labelledby="page-title">
+    <div class="stars" aria-hidden="true"></div>
+    <div class="container mission">
+
+      <div class="mission__intro">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg><span aria-current="page">Save Santa</span></nav>
+        <p class="eyebrow eyebrow--pill eyebrow--alert" data-reveal><span class="pulse" aria-hidden="true"></span>Breaking news · Christmas mission</p>
+        <h1 id="page-title" class="h1 mission__title" data-reveal style="--delay:.06s">The aliens have <span class="text-glow">taken Santa!</span></h1>
+        <p class="mission__lead" data-reveal style="--delay:.12s">Our alien friends beamed Santa up to the mothership, and only Lydenburg can bring him home. Every Nice shake you order brings him one step down the beam. Every Naughty shake sends him one step back up.</p>
+        <p class="mission__goal" data-reveal style="--delay:.18s"><svg class="icon icon--fill" aria-hidden="true"><use href="#i-star"/></svg><span>Order <b data-goal>200</b> Nice shakes before Christmas and Santa is saved!</span></p>
+      </div>
+
+      <div class="mission__scene" data-reveal="zoom" style="--delay:.1s">
+        <div class="rescue" data-rescue>
+          <div class="stars" aria-hidden="true"></div>
+          <span class="badge rescue__caption"><span class="pulse" aria-hidden="true"></span>Live rescue tracker</span>
+          <div class="rescue__beam" aria-hidden="true"></div>
+          <svg class="rescue__gift rescue__gift--1" viewBox="0 0 60 60" style="--gift:#8b5cf6;--ribbon:#ffd23f" aria-hidden="true"><use href="#gift"/></svg>
+          <svg class="rescue__gift rescue__gift--2" viewBox="0 0 60 60" style="--gift:#2fb455;--ribbon:#e3193f" aria-hidden="true"><use href="#gift"/></svg>
+          <svg class="rescue__gift rescue__gift--3" viewBox="0 0 60 60" style="--gift:#e3193f;--ribbon:#ffffff" aria-hidden="true"><use href="#gift"/></svg>
+          <div class="rescue__ship" aria-hidden="true">
+            <picture><source srcset="assets/img/ufo-lime.webp" type="image/webp"><img src="assets/img/ufo-lime.png" width="352" height="131" alt=""></picture>
+          </div>
+          <ol class="rescue__scale" data-scale aria-hidden="true"></ol>
+          <div class="rescue__santa" data-santa>
+            <svg viewBox="0 0 200 250" role="img" aria-label="Santa, floating in the alien tractor beam"><use href="#santa"/></svg>
+            <span class="rescue__tag" aria-hidden="true"><b data-santa-count>0</b><small>of <span data-goal>200</span></small></span>
+          </div>
+          <div class="rescue__ground" aria-hidden="true">
+            <svg viewBox="0 0 540 132" preserveAspectRatio="xMidYMax slice">
+              <defs>
+                <linearGradient id="g-snow" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f6f9ff"/><stop offset="1" stop-color="#b6c3e6"/></linearGradient>
+                <linearGradient id="g-snow-back" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#8f98d6"/><stop offset="1" stop-color="#4c4f94"/></linearGradient>
+                <radialGradient id="g-pad"><stop offset="0" stop-color="#b8ff3c" stop-opacity=".6"/><stop offset="1" stop-color="#b8ff3c" stop-opacity="0"/></radialGradient>
+              </defs>
+              <path d="M0,58 C60,36 120,50 180,42 C250,32 300,54 360,46 C430,36 490,46 540,38 L540,132 L0,132 Z" fill="url(#g-snow-back)" opacity=".7"/>
+              <path d="M0,86 C80,70 160,80 240,76 C320,72 380,86 450,80 C500,76 520,72 540,74 L540,132 L0,132 Z" fill="url(#g-snow)"/>
+              <ellipse cx="270" cy="96" rx="100" ry="18" fill="url(#g-pad)"/>
+              <ellipse cx="270" cy="96" rx="64" ry="10" fill="none" stroke="#8fd61f" stroke-width="2" stroke-dasharray="6 6"/>
+              <g fill="#b8ff3c">
+                <circle class="light" cx="206" cy="96" r="3"/><circle class="light" cx="226" cy="105" r="3"/><circle class="light" cx="252" cy="106" r="3"/><circle class="light" cx="288" cy="106" r="3"/>
+                <circle class="light" cx="314" cy="105" r="3"/><circle class="light" cx="334" cy="96" r="3"/><circle class="light" cx="314" cy="87" r="3"/><circle class="light" cx="226" cy="87" r="3"/>
+              </g>
+              <!-- Christmas tree -->
+              <g transform="translate(70 18)">
+                <rect x="-5" y="58" width="10" height="12" fill="#6b3a1c"/>
+                <path d="M0,0 L24,30 L14,30 L32,52 L18,52 L38,66 L-38,66 L-18,52 L-32,52 L-14,30 L-24,30 Z" fill="#1f7a3e"/>
+                <path d="M0,0 L24,30 L14,30 L32,52 L18,52 L38,66 L4,66 Z" fill="#165f30"/>
+                <path d="M0,-9 l2.6,5.4 5.9,.8 -4.3,4.1 1,5.8 -5.2,-2.8 -5.2,2.8 1,-5.8 -4.3,-4.1 5.9,-.8 Z" fill="#ffd23f"/>
+                <circle class="light" cx="-8" cy="26" r="2.8" fill="#ff3d9a"/><circle class="light" cx="10" cy="40" r="2.8" fill="#ffd23f"/>
+                <circle class="light" cx="-16" cy="48" r="2.8" fill="#7fcfff"/><circle class="light" cx="20" cy="58" r="2.8" fill="#ff3d9a"/>
+                <circle class="light" cx="-4" cy="58" r="2.8" fill="#b8ff3c"/><circle class="light" cx="6" cy="18" r="2.4" fill="#b8ff3c"/>
+              </g>
+              <!-- the Area 52 shop -->
+              <g transform="translate(448 40)">
+                <path d="M-34,24 L0,4 L34,24 Z" fill="#f6f9ff"/>
+                <rect x="-30" y="24" width="60" height="38" fill="#2a1d4f"/>
+                <rect x="-22" y="34" width="16" height="14" rx="2" fill="#ffd23f" opacity=".9"/>
+                <rect x="6" y="34" width="16" height="28" rx="2" fill="#ff3d9a" opacity=".85"/>
+                <rect x="-24" y="12" width="48" height="12" rx="3" fill="#0b0a18" stroke="#b8ff3c" stroke-width="1.5"/>
+                <text x="0" y="21.5" text-anchor="middle" font-size="8" font-weight="800" fill="#b8ff3c" style="font-family:Unbounded,Arial Black,sans-serif">AREA 52</text>
+              </g>
+            </svg>
+          </div>
+          <canvas class="rescue__snow" data-snow aria-hidden="true"></canvas>
+          <p class="rescue__saved" data-saved hidden>Santa is saved!</p>
+        </div>
+        <p class="rescue-caption"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>Updated daily by the Area 52 crew</p>
+      </div>
+
+      <div class="mission__panel">
+        <p class="mission__status" data-status role="status"><svg class="icon icon--fill" aria-hidden="true"><use href="#i-sparkle"/></svg><span data-status-text>Loading the latest rescue numbers…</span></p>
+        <div class="stats">
+          <div class="stat stat--nice"><span class="stat__label"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>Nice shakes</span><span class="stat__value" data-stat="nice">0</span><span class="stat__note">Each one brings Santa down</span></div>
+          <div class="stat stat--naughty"><span class="stat__label"><svg class="icon" aria-hidden="true"><use href="#i-zap"/></svg>Naughty shakes</span><span class="stat__value" data-stat="naughty">0</span><span class="stat__note">Each one sends him back up</span></div>
+          <div class="stat stat--needed"><span class="stat__label"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>Still needed</span><span class="stat__value" data-stat="needed">200</span><span class="stat__note">Nice shakes to save Santa</span></div>
+          <div class="stat stat--days"><span class="stat__label"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>Time left</span><span class="stat__value" data-stat="days">–</span><span class="stat__note" data-stat="deadline">Until Christmas Eve</span></div>
+        </div>
+        <div class="meter">
+          <div class="meter__top"><span>Rescue progress</span><strong data-meter-label>0 of 200 steps</strong></div>
+          <div class="meter__track" role="progressbar" aria-label="Rescue progress" aria-valuemin="0" aria-valuemax="200" aria-valuenow="0" data-meter><span class="meter__fill" data-meter-fill></span></div>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--primary btn--lg" href="#christmas-shakes">See the Christmas shakes<svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
+          <a class="btn btn--ghost btn--lg" href="#how">How it works</a>
+        </div>
+        <p class="updated"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span data-updated>The crew updates these numbers every day.</span></p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section" id="christmas-shakes" aria-labelledby="xmas-title">
+    <div class="container">
+      <div class="section-head">
+        <div data-reveal>
+          <p class="eyebrow"><span class="eyebrow__num">01</span>Christmas shakes</p>
+          <h2 id="xmas-title" class="h2">Choose your <span class="text-glow-pink">side.</span></h2>
+        </div>
+        <div class="section-head__aside" data-reveal style="--delay:.1s">
+          <p>Six festive shakes, here for Christmas only. Order from the Nice list to bring Santa home, or go Naughty and send him back to the mothership.</p>
+        </div>
+      </div>
+      <div class="xmas-lists">
+        <div class="xmas-list xmas-list--nice" data-reveal>
+          <div class="xmas-list__head"><h3>The Nice list</h3><span class="xmas-list__effect"><svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg>Brings Santa down</span></div>
+          <ul class="xmas-grid" role="list" data-list="nice"></ul>
+        </div>
+        <div class="xmas-list xmas-list--naughty" data-reveal style="--delay:.08s">
+          <div class="xmas-list__head"><h3>The Naughty list</h3><span class="xmas-list__effect"><svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg>Sends Santa up</span></div>
+          <ul class="xmas-grid" role="list" data-list="naughty"></ul>
+        </div>
+      </div>
+      <noscript><p class="tracker-error">Turn on JavaScript to see the live Santa tracker and the Christmas shakes.</p></noscript>
+    </div>
+  </section>
+
+  <section class="section" id="how" style="padding-top:0" aria-labelledby="how-title">
+    <div class="container">
+      <div class="section-head">
+        <div data-reveal>
+          <p class="eyebrow"><span class="eyebrow__num">02</span>The rescue rules</p>
+          <h2 id="how-title" class="h2">How to save <span class="text-glow">Christmas.</span></h2>
+        </div>
+        <div class="section-head__aside" data-reveal style="--delay:.1s"><p>The Area 52 crew updates the tracker every day, so check back to see how far Santa has come.</p></div>
+      </div>
+      <ol class="steps" role="list">
+        <li data-reveal><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg><h3>Order a Nice shake</h3><p>Every Nice shake brings Santa one step down the tractor beam, closer to Lydenburg.</p></li>
+        <li data-reveal style="--delay:.08s"><svg class="icon" aria-hidden="true"><use href="#i-zap"/></svg><h3>Naughty shakes fight back</h3><p>Every Naughty shake sends Santa one step back up to the mothership. Choose wisely, earthling.</p></li>
+        <li data-reveal style="--delay:.16s"><svg class="icon" aria-hidden="true"><use href="#i-gift"/></svg><h3>Reach <span data-goal>200</span> by Christmas</h3><p>Santa is <span data-goal>200</span> steps from home. Bring him all the way down before Christmas and he lands safely.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section--tight" style="padding-top:0" aria-labelledby="cta-title">
+    <div class="cta" data-reveal>
+      <div class="stars" aria-hidden="true"></div>
+      <div class="cta__copy">
+        <p class="eyebrow"><svg class="icon icon--fill" aria-hidden="true"><use href="#i-sparkle"/></svg>Every Nice shake counts</p>
+        <h2 id="cta-title" class="h2 cta__title">Come in and help save Christmas.</h2>
+        <p>Pick your side at Shop 9, River Crossing, Lydenburg. Santa is counting on you, earthling.</p>
+        <div class="btn-row">
+          <a class="btn btn--dark btn--lg" href="https://www.google.com/maps/search/?api=1&amp;query=Shop+9+River+Crossing+Lydenburg+South+Africa" target="_blank" rel="noopener">Get directions<svg class="icon" data-diag aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+          <a class="btn btn--ghost btn--lg" href="tel:+27740995437">Call 074 099 5437</a>
+        </div>
+      </div>
+      <div class="abduction abduction--santa" aria-hidden="true">
+        <span class="abduction__beam"></span>
+        <picture><source srcset="assets/img/ufo-lime.webp" type="image/webp"><img class="abduction__ufo" src="assets/img/ufo-lime.png" width="352" height="131" alt="" loading="lazy" decoding="async"></picture>
+        <svg class="abduction__santa" viewBox="0 0 200 250"><use href="#santa"/></svg>
+        <span class="abduction__glow"></span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer__top">
+    <div class="footer__brand">
+      <a class="brand" href="index.html">
+        <img class="brand__logo" src="assets/logo.jpg" width="48" height="48" alt="" loading="lazy">
+        <span class="brand__text"><span class="brand__name">Area <b>52</b></span> <span class="brand__tag">Milkshake Bar</span></span>
+      </a>
+      <p>Out of this world milkshakes, made to order in Lydenburg. Thick, cold and seriously cosmic.</p>
+      <div class="footer__social">
+        <a href="https://www.facebook.com/search/top?q=Area%2052%20Milkshake%20Bar" target="_blank" rel="noopener" aria-label="Area 52 on Facebook"><svg class="icon" aria-hidden="true"><use href="#i-facebook"/></svg></a>
+        <a href="mailto:enquires@area52milkshakebar.com" aria-label="Email Area 52"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a>
+        <a href="tel:+27740995437" aria-label="Call Area 52"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></a>
+      </div>
+    </div>
+    <div class="footer__col">
+      <h2>Explore</h2>
+      <ul role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">The menu</a></li>
+        <li><a href="about.html">Our story</a></li>
+        <li><a href="contact.html">Visit us</a></li>
+        <li><a href="index.html#arcade">Arcade zone</a></li>
+        <li><a href="santa.html">Save Santa</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h2>Landing spot</h2>
+      <address>Shop 9, River Crossing<br>Lydenburg, Mpumalanga<br>South Africa</address>
+      <a class="link-arrow" href="https://www.google.com/maps/search/?api=1&amp;query=Shop+9+River+Crossing+Lydenburg+South+Africa" target="_blank" rel="noopener">Get directions<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="footer__col">
+      <h2>Make contact</h2>
+      <ul role="list">
+        <li><a href="tel:+27740995437">074 099 5437</a></li>
+        <li><a href="mailto:enquires@area52milkshakebar.com">enquires@area52milkshakebar.com</a></li>
+        <li><a href="https://www.facebook.com/search/top?q=Area%2052%20Milkshake%20Bar" target="_blank" rel="noopener">Follow us on Facebook</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__wordmark" aria-hidden="true">AREA 52</div>
+  <div class="container footer__bottom">
+    <p>&copy; <span data-year>2026</span> Area 52 Milkshake Bar &middot; Lydenburg, South Africa</p>
+    <p><svg class="icon icon--fill" aria-hidden="true"><use href="#i-alien"/></svg>Made for earthlings. Approved by aliens.</p>
+    <a class="to-top" href="#top">Back to top<svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
+  </div>
+</footer>
+<script type="application/json" id="santa-data">{"goal":200,"nice":0,"naughty":0,"deadline":"2026-12-24T23:59:00+02:00","updatedAt":null,"sampleShakes":true,"shakes":[{"name":"Candy Cane Comet","description":"Peppermint and vanilla, swirled with crushed candy cane.","price":"","list":"nice","theme":"candycane","look":{"shake":"#ffd2dc","drip":"#e3193f","straw":"#e3193f","top":"top-candycane"}},{"name":"Reindeer Red Velvet","description":"Red velvet cake shake with a cream cheese drizzle and holly on top.","price":"","list":"nice","theme":"redvelvet","look":{"shake":"#c81d3a","drip":"#fff3ea","straw":"#b8ff3c","top":"top-holly"}},{"name":"Snowball Supernova","description":"Vanilla, marshmallow and white chocolate snow.","price":"","list":"nice","theme":"snowball","look":{"shake":"#e6f3ff","drip":"#7fcfff","straw":"#8b5cf6","top":"top-snow"}},{"name":"Lump of Coal","description":"Dark chocolate and cookie crumble, for earthlings who have been a little naughty.","price":"","list":"naughty","theme":"coal","look":{"shake":"#4a3a40","drip":"#120c12","straw":"#ff3d9a","top":"top-coal"}},{"name":"Gingerbread Getaway","description":"Spiced gingerbread and caramel, with a runaway gingerbread man.","price":"","list":"naughty","theme":"gingerbread","look":{"shake":"#c8874a","drip":"#7a3f16","straw":"#b8ff3c","top":"top-gingerbread"}},{"name":"Santa Hat Heist","description":"Strawberries and cream, wearing Santa's stolen hat.","price":"","list":"naughty","theme":"santahat","look":{"shake":"#ff7a95","drip":"#fff6ee","straw":"#b8ff3c","top":"top-santahat"}}]}</script>
+<script src="js/script.js" defer></script>
+<script src="js/santa.js" defer></script>
+</body>
+</html>

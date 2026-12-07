@@ -1,0 +1,58 @@
+{
+    "goal": 200,
+    "nice": 0,
+    "naughty": 0,
+    "deadline": "2026-12-24T23:59:00+02:00",
+    "updatedAt": null,
+    "sampleShakes": true,
+    "shakes": [
+        {
+            "name": "Candy Cane Comet",
+            "description": "Peppermint and vanilla, swirled with crushed candy cane.",
+            "price": "",
+            "list": "nice",
+            "theme": "candycane",
+            "look": { "shake": "#ffd2dc", "drip": "#e3193f", "straw": "#e3193f", "top": "top-candycane" }
+        },
+        {
+            "name": "Reindeer Red Velvet",
+            "description": "Red velvet cake shake with a cream cheese drizzle and holly on top.",
+            "price": "",
+            "list": "nice",
+            "theme": "redvelvet",
+            "look": { "shake": "#c81d3a", "drip": "#fff3ea", "straw": "#b8ff3c", "top": "top-holly" }
+        },
+        {
+            "name": "Snowball Supernova",
+            "description": "Vanilla, marshmallow and white chocolate snow.",
+            "price": "",
+            "list": "nice",
+            "theme": "snowball",
+            "look": { "shake": "#e6f3ff", "drip": "#7fcfff", "straw": "#8b5cf6", "top": "top-snow" }
+        },
+        {
+            "name": "Lump of Coal",
+            "description": "Dark chocolate and cookie crumble, for earthlings who have been a little naughty.",
+            "price": "",
+            "list": "naughty",
+            "theme": "coal",
+            "look": { "shake": "#4a3a40", "drip": "#120c12", "straw": "#ff3d9a", "top": "top-coal" }
+        },
+        {
+            "name": "Gingerbread Getaway",
+            "description": "Spiced gingerbread and caramel, with a runaway gingerbread man.",
+            "price": "",
+            "list": "naughty",
+            "theme": "gingerbread",
+            "look": { "shake": "#c8874a", "drip": "#7a3f16", "straw": "#b8ff3c", "top": "top-gingerbread" }
+        },
+        {
+            "name": "Santa Hat Heist",
+            "description": "Strawberries and cream, wearing Santa's stolen hat.",
+            "price": "",
+            "list": "naughty",
+            "theme": "santahat",
+            "look": { "shake": "#ff7a95", "drip": "#fff6ee", "straw": "#b8ff3c", "top": "top-santahat" }
+        }
+    ]
+}
